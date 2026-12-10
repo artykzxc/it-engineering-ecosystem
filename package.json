@@ -1,0 +1,32 @@
+{
+  "name": "it-engineering-ecosystem",
+  "version": "2.1.0",
+  "description": "Interactive engineering encyclopedia of IT roles, technologies, architecture and team ecosystems",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "node --check js/logic.js"
+  },
+  "keywords": [
+    "education",
+    "software-engineering",
+    "it-roles",
+    "architecture",
+    "devops",
+    "artificial-intelligence",
+    "reveal.js",
+    "vite",
+    "interactive-presentation"
+  ],
+  "type": "module",
+  "dependencies": {
+    "reveal.js": "^6.0.2"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  },
+  "private": true,
+  "author": "Artyk",
+  "license": "MIT"
+}
